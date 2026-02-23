@@ -1,5 +1,10 @@
 # 💫 About Me:
-Hi, I'm Aman Kumar 👋<br><br>🚀 Machine Learning Enthusiast | Engineering Student  <br>💻 Passionate about Data Science, AI, and Software Development  <br>📊 I love building Machine Learning projects and solving real-world problems  <br>🎯 Currently focusing on Machine Learning, Python, and Data Analysis  <br>🌱 Always learning and improving my technical skills  <br><br>Welcome to my GitHub profile!<br><br><br>🔭 I’m currently working on Machine Learning Projects  <br>👯 I’m looking to collaborate on ML and Python projects  <br>🤝 I’m looking for help with advanced Machine Learning and AI  <br>🌱 I’m currently learning Machine Learning, Data Science, and Python  <br>💬 Ask me about Python, Machine Learning, and Data Analysis  <br>⚡ Fun fact: I love turning data into insights and predictions<br>
+Hi, I'm Aman Kumar 👋<br><br>
+🎓 B.Tech CSE (AI) Student  <br>
+🤖 Interested in Machine Learning, Data Science & AI  <br>
+🌌 Exploring AI applications in Space & Scientific Computing  <br>
+💻 Building practical ML projects with Python  <br><br>
+📫 Open to research collaboration and learning opportunities
 
 
 ## 🌐 Socials:
